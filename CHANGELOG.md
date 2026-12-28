@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.6.18](https://github.com/primait/jwks_client/compare/v0.6.17...v0.6.18) - 2026-12-28
+
+### Other
+
+- Bump rust from 1.100.0 to 1.100.1 ([#103](https://github.com/primait/jwks_client/pull/103))
+
 ## [0.6.17](https://github.com/primait/jwks_client/compare/v0.6.16...v0.6.17) - 2026-12-11
 
 ### Other
